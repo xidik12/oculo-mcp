@@ -1,0 +1,19 @@
+{
+  "name": "oculo-mcp",
+  "version": "0.1.0",
+  "description": "MCP bridge for connecting Claude Code to the Oculo browser",
+  "type": "module",
+  "main": "oculo-mcp.mjs",
+  "bin": {
+    "oculo-mcp": "./oculo-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node oculo-mcp.mjs"
+  },
+  "keywords": ["mcp", "oculo", "browser", "claude-code", "ai"],
+  "author": "Salakhitdinov Khidayotullo",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0"
+  }
+}
