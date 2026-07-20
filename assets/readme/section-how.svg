@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="104" viewBox="0 0 1200 104"
+     role="img" aria-labelledby="t d">
+  <title id="t">Section: how it works</title>
+  <desc id="d">Section header: How it works.</desc>
+  <rect width="1200" height="104" rx="16" fill="#0B0D10"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="102.5" rx="15.25" fill="none" stroke="#1E242B" stroke-width="1.5"/>
+  <g transform="translate(72 52)">
+    <circle r="21" fill="#0B0D10" stroke="#35D0C0" stroke-width="1.7"/>
+    <g stroke="#35D0C0" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.9">
+      <line x1="0" y1="-15" x2="7.5" y2="-5"/>
+      <line x1="13" y1="-7.5" x2="7.5" y2="5"/>
+      <line x1="13" y1="7.5" x2="0" y2="10"/>
+      <line x1="0" y1="15" x2="-7.5" y2="5"/>
+      <line x1="-13" y1="7.5" x2="-7.5" y2="-5"/>
+      <line x1="-13" y1="-7.5" x2="0" y2="-10"/>
+    </g>
+    <circle r="2.8" fill="#E8B24A"/>
+  </g>
+  <text x="120" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#35D0C0">/ 01</text>
+  <text x="120" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#E7EAEE" letter-spacing="-0.5">How it works</text>
+  <text x="1136" y="59" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#79828C">stdio in, local HTTP out</text>
+</svg>

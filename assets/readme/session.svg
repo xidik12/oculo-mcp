@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="392" viewBox="0 0 1200 392"
+     role="img" aria-labelledby="stitle sdesc">
+  <title id="stitle">A Claude Code session driving Oculo</title>
+  <desc id="sdesc">Terminal transcript. The user asks Claude Code to go to github.com and search for "electron browser". Claude responds by calling Oculo's tools: act to navigate, fill to enter the search and submit, and read to extract the results, then reports it found 5 results.</desc>
+
+  <rect width="1200" height="392" rx="20" fill="#0B0D10"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="390.5" rx="19.25" fill="none" stroke="#1E242B" stroke-width="1.5"/>
+
+  <!-- terminal window -->
+  <g transform="translate(40 32)">
+    <rect width="1120" height="328" rx="12" fill="#101419" stroke="#242c34" stroke-width="1.5"/>
+    <!-- title bar -->
+    <path d="M0 12 A12 12 0 0 1 12 0 H1108 A12 12 0 0 1 1120 12 V44 H0 Z" fill="#161b21"/>
+    <circle cx="24" cy="22" r="5.5" fill="#3a424b"/>
+    <circle cx="44" cy="22" r="5.5" fill="#3a424b"/>
+    <circle cx="64" cy="22" r="5.5" fill="#3a424b"/>
+    <text x="560" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#79828C">claude code &#8212; oculo</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">
+      <!-- user prompt -->
+      <text x="28" y="86"><tspan fill="#E8B24A" font-weight="700">&#8250; </tspan><tspan fill="#E7EAEE">Go to github.com and search for </tspan><tspan fill="#35D0C0">"electron browser"</tspan></text>
+
+      <!-- assistant -->
+      <text x="28" y="126"><tspan fill="#79828C">Claude:</tspan><tspan fill="#C3C9D0"> I'll use Oculo to browse.</tspan></text>
+
+      <!-- tool calls -->
+      <text x="52" y="164"><tspan fill="#35D0C0">&#8594; act</tspan><tspan fill="#6d7681">  { action: </tspan><tspan fill="#C3C9D0">"navigate"</tspan><tspan fill="#6d7681">, url: </tspan><tspan fill="#C3C9D0">"https://github.com"</tspan><tspan fill="#6d7681"> }</tspan></text>
+      <text x="52" y="196"><tspan fill="#35D0C0">&#8594; fill</tspan><tspan fill="#6d7681"> { fields: { </tspan><tspan fill="#C3C9D0">"Search"</tspan><tspan fill="#6d7681">: </tspan><tspan fill="#C3C9D0">"electron browser"</tspan><tspan fill="#6d7681"> }, submit: </tspan><tspan fill="#E8B24A">true</tspan><tspan fill="#6d7681"> }</tspan></text>
+      <text x="52" y="228"><tspan fill="#35D0C0">&#8594; read</tspan><tspan fill="#6d7681"> { what: </tspan><tspan fill="#C3C9D0">"search results"</tspan><tspan fill="#6d7681"> }</tspan></text>
+
+      <!-- result -->
+      <text x="28" y="272"><tspan fill="#3ad6c6" font-weight="700">&#10003;</tspan><tspan fill="#C3C9D0"> Found 5 results &#8212; screenshot saved, DOM read, no API key touched.</tspan></text>
+
+      <!-- caret -->
+      <text x="28" y="308"><tspan fill="#E8B24A" font-weight="700">&#8250; </tspan><tspan fill="#3a424b">&#9608;</tspan></text>
+    </g>
+  </g>
+</svg>
